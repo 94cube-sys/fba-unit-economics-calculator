@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon FBA vs Shopify DTC Unit Economics Calculator (Free)</title>
+<meta name="description" content="Free 2027 unit-economics calculator for Amazon FBA &amp; Shopify DTC sellers: enter price, FOB, tariff %, FBA fees, ACoS / CAC and return rate to get net profit per unit, net margin and break-even ROAS instantly in your browser.">
+<meta name="keywords" content="fba calculator, amazon fba profit calculator, shopify unit economics calculator, landed cost calculator, tariff calculator, break even roas calculator, fba fees 2027, referral fee calculator, acos calculator, dtc cac calculator, ecommerce unit economics, amazon seller profit margin">
+<meta name="author" content="UnitLens">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="0ZtyzhrGKpnXoE-4vBDPUL9AB4nOeaM6bCjTJY8B-jw">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f5fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#070c17" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://94cube-sys.github.io/fba-unit-economics-calculator/">
+<meta property="og:url" content="https://94cube-sys.github.io/fba-unit-economics-calculator/">
+<meta property="og:image" content="https://94cube-sys.github.io/fba-unit-economics-calculator/preview.png">
+<meta property="og:site_name" content="UnitLens">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Amazon FBA vs Shopify DTC Unit Economics Calculator — Free">
+<meta property="og:description" content="What does one unit really earn on Amazon vs your own Shopify store — after landed cost, tariffs, FBA fees, ACoS / CAC, returns and fixed costs? Net profit per unit, margin and break-even ROAS — free, instant, private.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://94cube-sys.github.io/fba-unit-economics-calculator/preview.png">
+<meta name="twitter:title" content="Amazon FBA vs Shopify DTC Unit Economics Calculator (Free)">
+<meta name="twitter:description" content="Net profit per unit, net margin, break-even ACoS / ROAS and max CAC for Amazon FBA and Shopify DTC — with 2027 fees, tariff landed cost and returns. No signup.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230d9488'/%3E%3Cstop offset='1' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='800' text-anchor='middle' fill='%23fff'%3EUL%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Amazon FBA vs Shopify DTC Unit Economics Calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "description": "Free unit-economics calculator for Amazon FBA and Shopify DTC sellers: landed cost with tariffs, 2027 FBA fees, referral fee, storage, returns, ACoS / CAC, allocated fixed costs, net profit per unit, net margin and break-even ROAS as you type.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Amazon FBA and Shopify DTC unit economics side by side",
+    "Landed cost with FOB, freight, brokerage, prep and tariff % on FOB",
+    "Amazon referral fee, FBA fulfillment fee with 3.5% fuel surcharge, storage, returns and ACoS",
+    "Shopify payment processing, shipping, pick and pack, return loss and CAC",
+    "Net profit per unit, net margin, ROI on landed cost, break-even ACoS, break-even ROAS and max CAC",
+    "Allocated fixed cost per unit, monthly profit, shareable link and light / dark theme"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How is net profit per unit calculated?","acceptedAnswer":{"@type":"Answer","text":"Net revenue = list price × (1 − average discount). From that, subtract landed cost (FOB + freight, brokerage & prep + tariff), channel costs — Amazon referral fee, FBA fulfillment fee incl. 3.5% surcharge, storage and return loss, or Shopify payment processing, shipping, pick & pack and return loss — then advertising (ACoS) or CAC, and the allocated fixed cost (monthly fixed costs ÷ monthly units). Net margin = net profit per unit ÷ net revenue."}},
+    {"@type":"Question","name":"How are landed cost and the tariff calculated?","acceptedAnswer":{"@type":"Answer","text":"Landed cost = FOB + freight, brokerage & prep + duty, where duty = FOB × tariff %. For China in December 2026 the stack is MFN duty (about 0–8%) + Section 301 list duty (commonly 25%) + the 12.5% forced-labor duty (China / Hong Kong, since July 24, 2026) — the sample's 40.9% is 3.4% + 25% + 12.5%. The proposed 20% excess-capacity tariff is not included. Confirm your HTS classification with a licensed customs broker."}},
+    {"@type":"Question","name":"How does return loss work?","acceptedAnswer":{"@type":"Answer","text":"Return loss = return rate × the value you do not recover on a returned unit. On Amazon that is price × (1 − restock recovery %). On Shopify DTC you also lose the outbound shipping you already paid: return rate × (price × (1 − restock recovery %) + shipping per order)."}},
+    {"@type":"Question","name":"What is break-even ROAS and break-even ACoS?","acceptedAnswer":{"@type":"Answer","text":"Break-even ACoS = contribution before advertising (CM1) ÷ net revenue — the most you can spend on ads as a percentage of revenue before the unit loses money, before fixed costs. Break-even ROAS = 1 ÷ break-even ACoS (net revenue ÷ CM1). For Shopify DTC the same ceiling is the maximum CAC per order (contribution before CAC), and break-even ROAS = net revenue ÷ that contribution. Fixed costs are not included, so you still need enough orders to cover them."}},
+    {"@type":"Question","name":"Does the FBA fulfillment fee include the 2027 surcharge?","acceptedAnswer":{"@type":"Answer","text":"Enter the 2027 FBA fulfillment fee from the rate card (effective January 15, 2027 — non-peak, standard size, by weight band and price band). The calculator adds the 3.5% fuel & logistics surcharge automatically. Sample: $7.24 × 1.035 = $7.49."}},
+    {"@type":"Question","name":"Is the referral fee based on list price or net revenue?","acceptedAnswer":{"@type":"Answer","text":"The referral fee is charged on the sale price before your average discount, with the $0.30 per-item minimum, matching how Amazon bills it. Enter your category's rate — 15% for Home & Kitchen, Sports & Outdoors, Pet Supplies, Tools and many more; 8% for Consumer Electronics, Computers or Full-size Appliances; tiered rates for Clothing, Jewelry, Furniture and Appliances. The Pro workbook has all 31 US categories built in."}},
+    {"@type":"Question","name":"What does the Shopify DTC side include?","acceptedAnswer":{"@type":"Answer","text":"Shopify Payments Basic online card rate (2.9% + $0.30 per order), your shipping cost per order, pick/pack labour per order and a blended CAC per order. The Shopify plan fee ($39/mo on monthly billing or $29/mo yearly) belongs in monthly fixed costs."}},
+    {"@type":"Question","name":"Why does Amazon win or lose in the sample?","acceptedAnswer":{"@type":"Answer","text":"With a $42.99 list price, 8% average discount, $11.14 landed cost and 13% ACoS, Amazon FBA retains $3.49 per unit (8.8% net margin) after $4.76 of allocated fixed cost. Shopify DTC at a $22 CAC loses $8.56 per unit (−21.6%) because the CAC is above the $18.20 break-even CAC."}},
+    {"@type":"Question","name":"Does this calculator model aged storage or low-inventory fees?","acceptedAnswer":{"@type":"Answer","text":"It takes a storage cost per unit per month, so enter the 2027 blended rate for your inventory age (from February 1, 2027: $0.78 / $2.78 / $6.68 / $7.68 / $8.68 per cubic foot by age, plus the October–December add-on of $1.62; the sample is about $0.30 per unit). Age-based storage tables, the 28-day low-inventory-fee flag and reorder points are in the Pro workbook."}},
+    {"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator is a single HTML file with no server, no CDN and no analytics. All calculations run in your browser, and an optional share link encodes your inputs in the URL itself."}},
+    {"@type":"Question","name":"Is there a spreadsheet version for my whole catalog?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 2027 Amazon FBA & Shopify Unit Economics, Tariff & Inventory Cash Flow Model is a $29 Excel + Google Sheets workbook (10 tabs, up to 8 SKUs): the 2027 FBA fee card, tariff stack, age-based storage, reorder points and PO cash, a 24-month cash forecast and a 9×9 price × landed-cost sensitivity matrix. Launch code FBA2027 takes 25% off ($29 → $21.75)."}},
+    {"@type":"Question","name":"Is this tax, accounting or financial advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning and estimating tool built on published 2027 rate cards and December 2026 tariff rules. Tax, accounting, legal and customs treatment depend on your own facts — confirm HTS classification with a licensed customs broker and your numbers with a qualified professional."}}
+  ]
+}
+</script>
+<style>
+/* ============ Design tokens ============ */
+:root{
+  --bg:#f3f5fb; --surface:#ffffff; --surface-2:#f8fafe; --surface-3:#eef2f9;
+  --text:#0b1424; --text-2:#37445e; --muted:#67748e;
+  --border:#e1e7f1; --border-strong:#c8d1e2;
+  --accent:#0d9488; --accent-2:#4f46e5; --accent-soft:rgba(13,148,136,.10);
+  --good:#047857; --good-soft:rgba(5,150,105,.10);
+  --warn:#b45309; --warn-soft:rgba(217,119,6,.12);
+  --bad:#b91c1c; --bad-soft:rgba(220,38,38,.10);
+  --a:#0d9488; --a-soft:rgba(13,148,136,.12);
+  --b:#4f46e5; --b-soft:rgba(79,70,229,.12);
+  --c:#c2410c; --c-soft:rgba(194,65,12,.12);
+  --d:#7c3aed; --d-soft:rgba(124,58,237,.12);
+  --track:#e9edf6;
+  --shadow: 0 1px 2px rgba(15,23,42,.04), 0 18px 42px -22px rgba(15,23,42,.22);
+  --shadow-sm: 0 1px 2px rgba(15,23,42,.05);
+  --grad: linear-gradient(120deg,#0d9488 0%, #0891b2 48%, #4f46e5 100%);
+  --glow-1: rgba(13,148,136,.12); --glow-2: rgba(79,70,229,.10);
+  --radius: 20px;
+}
+@media (prefers-color-scheme: dark){
+  :root[data-theme="auto"]{
+    --bg:#070c17; --surface:#0f172a; --surface-2:#0b1324; --surface-3:#17223a;
+    --text:#eef3fb; --text-2:#b6c2d8; --muted:#8a97b2;
+    --border:#1d2a44; --border-strong:#2c3d60;
+    --accent:#2dd4bf; --accent-2:#818cf8; --accent-soft:rgba(45,212,191,.12);
+    --good:#34d399; --good-soft:rgba(52,211,153,.12);
+    --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12);
+    --bad:#f87171; --bad-soft:rgba(248,113,113,.12);
+    --a:#2dd4bf; --a-soft:rgba(45,212,191,.14);
+    --b:#818cf8; --b-soft:rgba(129,140,248,.15);
+    --c:#fb923c; --c-soft:rgba(251,146,60,.15);
+    --d:#c084fc; --d-soft:rgba(192,132,252,.15);
+    --track:#1a2742;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -22px rgba(0,0,0,.75);
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+    --grad: linear-gradient(120deg,#34d399 0%, #38bdf8 48%, #818cf8 100%);
+    --glow-1: rgba(45,212,191,.10); --glow-2: rgba(129,140,248,.12);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#070c17; --surface:#0f172a; --surface-2:#0b1324; --surface-3:#17223a;
+  --text:#eef3fb; --text-2:#b6c2d8; --muted:#8a97b2;
+  --border:#1d2a44; --border-strong:#2c3d60;
+  --accent:#2dd4bf; --accent-2:#818cf8; --accent-soft:rgba(45,212,191,.12);
+  --good:#34d399; --good-soft:rgba(52,211,153,.12);
+  --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12);
+  --bad:#f87171; --bad-soft:rgba(248,113,113,.12);
+  --a:#2dd4bf; --a-soft:rgba(45,212,191,.14);
+  --b:#818cf8; --b-soft:rgba(129,140,248,.15);
+  --c:#fb923c; --c-soft:rgba(251,146,60,.15);
+  --d:#c084fc; --d-soft:rgba(192,132,252,.15);
+  --track:#1a2742;
+  --shadow: 0 1px 2px rgba(0,0,0,.35), 0 24px 48px -22px rgba(0,0,0,.75);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  --grad: linear-gradient(120deg,#34d399 0%, #38bdf8 48%, #818cf8 100%);
+  --glow-1: rgba(45,212,191,.10); --glow-2: rgba(129,140,248,.12);
+}
+
+/* ============ Base ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; min-height:100vh; color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Liberation Sans","Noto Sans","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic","DejaVu Sans",sans-serif;
+  font-size:15.5px; line-height:1.55;
+  background:
+    radial-gradient(1100px 560px at 88% -8%, var(--glow-1), transparent 62%),
+    radial-gradient(900px 520px at -8% 4%, var(--glow-2), transparent 60%),
+    var(--bg);
+  transition: background-color .2s ease, color .2s ease;
+}
+a{color:var(--accent-2); text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit; color:inherit}
+input,select{font:inherit; color:var(--text)}
+.wrap{width:min(1180px, 100% - 32px); margin-inline:auto}
+.sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky; top:0; z-index:30;
+  background:color-mix(in srgb, var(--bg) 86%, transparent);
+  -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.header-in{display:flex; align-items:center; justify-content:space-between; gap:14px; height:62px}
+.brand{display:flex; align-items:center; gap:10px; color:var(--text); font-weight:800; letter-spacing:-.02em}
+.brand:hover{text-decoration:none}
+.brand-mark{width:32px; height:32px; border-radius:9px; background:var(--grad); display:grid; place-items:center; color:#fff; font-size:12.5px; font-weight:900; letter-spacing:.01em; box-shadow:var(--shadow-sm)}
+.brand-name{font-size:17px}
+.brand-sub{font-size:12px; font-weight:600; color:var(--muted); margin-left:2px; display:none}
+@media (min-width:600px){ .brand-sub{display:inline} }
+.nav{display:flex; align-items:center; gap:6px}
+.nav a{color:var(--text-2); font-weight:600; font-size:13.5px; padding:8px 10px; border-radius:9px}
+.nav a:hover{background:var(--surface-3); text-decoration:none}
+.nav a.nav-cta{background:var(--text); color:var(--bg); padding:8px 13px}
+.nav a.nav-cta:hover{opacity:.9}
+@media (max-width:720px){ .nav a.hide-sm{display:none} .brand-name{font-size:15.5px} }
+.theme-btn{
+  width:38px; height:38px; border-radius:10px; border:1px solid var(--border);
+  background:var(--surface); cursor:pointer; display:grid; place-items:center; font-size:16px;
+  box-shadow:var(--shadow-sm);
+}
+.theme-btn:hover{border-color:var(--border-strong)}
+
+/* ============ Hero ============ */
+.hero{padding:54px 0 20px; text-align:center; position:relative}
+.eyebrow{
+  display:inline-flex; align-items:center; gap:8px; font-size:11.5px; font-weight:800; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--accent); background:var(--accent-soft);
+  padding:7px 13px; border-radius:999px;
+}
+.hero h1{font-size:clamp(31px, 5vw, 54px); line-height:1.07; letter-spacing:-.035em; margin:18px auto 14px; max-width:920px; font-weight:850}
+.grad-text{background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent}
+.hero .lede{max-width:760px; margin:0 auto; color:var(--text-2); font-size:clamp(15px, 2vw, 18px)}
+.hero-chips{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:22px auto 0}
+.hero-chip{
+  display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; color:var(--text-2);
+  background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:7px 13px; box-shadow:var(--shadow-sm);
+}
+
+/* ============ Sections ============ */
+main{padding-bottom:40px}
+section.block{padding:30px 0 6px}
+.sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:16px}
+.sec-head h2{font-size:clamp(22px, 3vw, 30px); letter-spacing:-.025em; margin:0; font-weight:820}
+.sec-head p{margin:4px 0 0; color:var(--muted); font-size:14px}
+.toolbar{display:flex; align-items:center; gap:10px; flex-wrap:wrap}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  border:1px solid var(--border); background:var(--surface); color:var(--text-2);
+  padding:9px 14px; border-radius:11px; font-size:13px; font-weight:700; cursor:pointer; box-shadow:var(--shadow-sm);
+  transition:border-color .15s ease, transform .05s ease;
+}
+.btn:hover{border-color:var(--border-strong)}
+.btn:active{transform:translateY(1px)}
+
+/* ============ Calculator cards ============ */
+.calc-grid{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:18px; align-items:start}
+.calc-grid .c-rev{order:1}
+.calc-grid .c-personal{order:2}
+.calc-grid .c-costs{order:3}
+.calc-grid .c-basis{order:4}
+@media (max-width:920px){ .calc-grid{grid-template-columns:1fr} .calc-grid .c-rev{order:1} .calc-grid .c-costs{order:2} .calc-grid .c-basis{order:3} .calc-grid .c-personal{order:4} }
+.card{
+  background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+  box-shadow:var(--shadow); overflow:hidden; position:relative; padding:0 0 10px; min-width:0;
+}
+.card::before{content:""; display:block; height:5px; background:var(--oa)}
+.card[data-accent="a"]{--oa:var(--a); --oa-soft:var(--a-soft)}
+.card[data-accent="b"]{--oa:var(--b); --oa-soft:var(--b-soft)}
+.card[data-accent="c"]{--oa:var(--c); --oa-soft:var(--c-soft)}
+.card[data-accent="d"]{--oa:var(--d); --oa-soft:var(--d-soft)}
+.card-head{display:flex; align-items:center; gap:10px; padding:16px 18px 6px; flex-wrap:wrap}
+.badge{
+  display:inline-grid; place-items:center; min-width:26px; height:26px; padding:0 7px; border-radius:8px;
+  font-size:12.5px; font-weight:900; letter-spacing:.02em; color:#fff; background:var(--oa, var(--accent));
+}
+.card-title{margin:0; font-size:17px; font-weight:800; letter-spacing:-.02em}
+.card-note{padding:0 18px 4px; margin:0; font-size:12.5px; color:var(--muted)}
+.fields{padding-top:4px}
+.field{display:block; padding:7px 18px 4px}
+.field-top{display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin-bottom:5px}
+.field-label{font-size:13px; font-weight:700; color:var(--text-2)}
+.field-unit{font-size:11px; color:var(--muted); white-space:nowrap}
+.field-hint{margin:4px 0 0; font-size:11px; color:var(--muted)}
+.input-wrap{display:flex; align-items:center; border:1px solid var(--border); background:var(--surface-2); border-radius:11px; transition:border-color .12s ease, box-shadow .12s ease; min-width:0}
+.input-wrap:focus-within{border-color:var(--oa, var(--accent)); box-shadow:0 0 0 3px var(--oa-soft, var(--accent-soft))}
+.input-wrap input{
+  flex:1; min-width:0; width:100%; border:none; background:transparent; outline:none; padding:10px 10px; font-size:15.5px;
+  font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.01em;
+}
+.input-wrap.select-wrap{padding:0}
+.input-wrap select{
+  flex:1; min-width:0; width:100%; border:none; background:transparent; outline:none; padding:10px 10px;
+  font-size:13.5px; font-weight:700; cursor:pointer; appearance:none; -webkit-appearance:none;
+  background-image:linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position:calc(100% - 16px) 50%, calc(100% - 11px) 50%;
+  background-size:5px 5px, 5px 5px; background-repeat:no-repeat; padding-right:28px;
+}
+.input-wrap.has-pre input{padding-left:2px}
+.input-wrap.has-suf input{padding-right:2px}
+.adorn{font-size:12px; font-weight:700; color:var(--muted); white-space:nowrap}
+.adorn.pre{padding-left:11px}
+.adorn.suf{padding-right:11px}
+.mini-grid{display:grid; grid-template-columns:1fr 1fr; gap:0}
+@media (max-width:420px){ .mini-grid{grid-template-columns:1fr} }
+.mini-grid .field:first-child{padding-right:9px}
+.mini-grid .field:last-child{padding-left:9px}
+@media (max-width:420px){ .mini-grid .field:first-child, .mini-grid .field:last-child{padding-left:18px; padding-right:18px} }
+
+/* ============ Home-test box (inside card D) ============ */
+.test-box{margin:12px 18px 6px; border:1px solid var(--border); background:var(--surface-2); border-radius:14px; padding:12px 14px}
+.tb-top{display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px}
+.tb-pill{display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; border-radius:999px; padding:4px 9px; background:var(--good-soft); color:var(--good)}
+.test-box.warn .tb-pill{background:var(--warn-soft); color:var(--warn)}
+.test-box.bad .tb-pill{background:var(--bad-soft); color:var(--bad)}
+.tb-limit{font-size:11.5px; color:var(--muted); font-weight:600}
+.tb-big{font-size:15px; font-weight:800; letter-spacing:-.01em}
+.tb-sub{font-size:12px; color:var(--muted); margin-top:2px}
+.tb-grid{display:grid; grid-template-columns:1fr 1fr; gap:6px 12px; margin-top:10px; padding-top:10px; border-top:1px dashed var(--border)}
+.tb-cell span{display:block; font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.tb-cell b{font-size:13.5px; font-weight:800; font-variant-numeric:tabular-nums}
+.card-hint{padding:8px 18px 4px; margin:0; font-size:11.5px; color:var(--muted); line-height:1.5}
+.card-hint code{background:var(--surface-3); border:1px solid var(--border); border-radius:5px; padding:1px 4px; font-size:11px}
+
+/* ============ Results ============ */
+#results{padding-top:36px}
+.banner{
+  display:flex; align-items:flex-start; gap:10px; border-radius:14px; padding:12px 15px; margin-bottom:14px;
+  font-size:13.5px; font-weight:600; border:1px solid transparent; line-height:1.5;
+}
+.banner .bn-ico{font-size:15px; line-height:1.3; flex:none}
+.banner.good{background:var(--good-soft); color:var(--good); border-color:color-mix(in srgb, var(--good) 25%, transparent)}
+.banner.warn{background:var(--warn-soft); color:var(--warn); border-color:color-mix(in srgb, var(--warn) 25%, transparent)}
+.banner.bad{background:var(--bad-soft); color:var(--bad); border-color:color-mix(in srgb, var(--bad) 25%, transparent)}
+.banner b{font-weight:800}
+
+.kpi-grid{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:14px; margin-bottom:16px}
+@media (max-width:980px){ .kpi-grid{grid-template-columns:repeat(2, minmax(0, 1fr))} }
+@media (max-width:520px){ .kpi-grid{grid-template-columns:1fr} }
+.kpi-card{
+  background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px 17px; box-shadow:var(--shadow-sm);
+  position:relative; overflow:hidden; min-width:0;
+}
+.kpi-card::after{content:""; position:absolute; inset:auto -30px -40px auto; width:120px; height:120px; border-radius:50%; background:var(--accent-soft); filter:blur(8px); pointer-events:none}
+.kpi-label{font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.kpi-value{font-size:clamp(25px, 3vw, 33px); font-weight:850; letter-spacing:-.03em; margin-top:6px; font-variant-numeric:tabular-nums; line-height:1.1}
+.kpi-value.neg{color:var(--bad)}
+.kpi-value.pos{color:var(--good)}
+.kpi-sub{font-size:12.5px; color:var(--muted); margin-top:4px}
+
+.split{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:16px; margin-bottom:16px; align-items:start}
+@media (max-width:920px){ .split{grid-template-columns:1fr} }
+.panel{background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:17px 18px; box-shadow:var(--shadow-sm); min-width:0}
+.panel h3{margin:0 0 4px; font-size:16.5px; letter-spacing:-.01em}
+.panel .p-sub{margin:0 0 10px; font-size:12px; color:var(--muted)}
+.panel h4{margin:16px 0 2px; padding-top:14px; border-top:1px solid var(--border); font-size:13.5px; letter-spacing:-.005em}
+.ledger{margin:0; display:grid; gap:0}
+.l-row{display:flex; justify-content:space-between; align-items:baseline; gap:14px; padding:7px 0; border-bottom:1px dashed var(--border)}
+.l-row:last-child{border-bottom:none}
+.l-row dt{font-size:13px; color:var(--text-2); font-weight:600; min-width:0}
+.l-sub{display:block; font-size:11px; color:var(--muted); font-weight:500; margin-top:1px}
+.l-row dd{margin:0; font-size:13.5px; font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap; letter-spacing:-.01em}
+.l-row neg dd{color:var(--bad)}
+.l-row.neg dd{color:var(--bad)}
+.l-row.pos dd{color:var(--good)}
+.l-row.sub-row{background:transparent; padding:5px 0}
+.l-row.sub-row dt{font-weight:500; color:var(--muted); font-size:12px}
+.l-row.sub-row dd{font-weight:600; color:var(--muted); font-size:12px}
+.l-row.total{margin-top:6px; padding-top:11px; border-top:2px solid var(--border); border-bottom:none}
+.l-row.total dt{font-size:13.5px; font-weight:800; color:var(--text)}
+.l-row.total dd{font-size:18px; font-weight:850; letter-spacing:-.02em}
+.l-row.hero-row{margin-top:4px; padding:12px 12px; border:none; border-radius:12px; background:var(--accent-soft)}
+.l-row.hero-row dt{font-size:13.5px; font-weight:800; color:var(--text)}
+.l-row.hero-row dd{font-size:20px}
+.l-row.hero-row.neg{background:var(--bad-soft)}
+.l-row.hero-row.neg dd{color:var(--bad)}
+
+/* money flow bar */
+.flow-wrap{margin-top:14px}
+.flow-title{font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-bottom:8px}
+.flow{display:flex; height:16px; border-radius:999px; overflow:hidden; background:var(--track)}
+.flow-seg{height:100%; width:0; transition:width .25s ease}
+.flow-seg.fees{background:#6366f1}
+.flow-seg.turn{background:#f59e0b}
+.flow-seg.opex{background:#0ea5e9}
+.flow-seg.int{background:#8b5cf6}
+.flow-seg.noi{background:#10b981}
+.flow-legend{display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:5px 14px; margin-top:10px}
+@media (max-width:520px){ .flow-legend{grid-template-columns:1fr} }
+.fl-item{display:flex; align-items:center; gap:7px; font-size:12px; color:var(--text-2); min-width:0}
+.fl-item .dot{width:9px; height:9px; border-radius:3px; flex:none}
+.fl-item .dot.fees{background:#6366f1} .fl-item .dot.turn{background:#f59e0b} .fl-item .dot.opex{background:#0ea5e9}
+.fl-item .dot.int{background:#8b5cf6} .fl-item .dot.noi{background:#10b981}
+.fl-item b{margin-left:auto; font-variant-numeric:tabular-nums; font-weight:800; white-space:nowrap}
+.fl-item span.pct{color:var(--muted); font-weight:600; min-width:42px; text-align:right}
+
+.note{
+  font-size:12.5px; color:var(--muted); margin:12px 2px 0; line-height:1.55;
+}
+.note strong{color:var(--text-2)}
+
+/* ============ Pro upsell ============ */
+#pro{padding-top:38px}
+.pro-card{
+  position:relative; overflow:hidden; border-radius:26px; color:#eef3fb;
+  background:
+    radial-gradient(720px 340px at 92% -10%, rgba(45,212,191,.34), transparent 60%),
+    radial-gradient(620px 320px at 0% 110%, rgba(129,140,248,.32), transparent 55%),
+    #0b1730;
+  border:1px solid #1e3355;
+  box-shadow:0 30px 60px -30px rgba(5, 15, 35, .65);
+  padding:34px clamp(20px, 4vw, 44px);
+  display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:28px; align-items:center;
+}
+@media (max-width:900px){ .pro-card{grid-template-columns:1fr; gap:20px} }
+.pro-kicker{display:inline-flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#5eead4; background:rgba(45,212,191,.14); border:1px solid rgba(45,212,191,.3); border-radius:999px; padding:6px 12px}
+.pro-card h2{font-size:clamp(24px, 3.4vw, 38px); letter-spacing:-.03em; line-height:1.1; margin:14px 0 10px; font-weight:850; color:#fff}
+.pro-card p{margin:0; color:#b9c7e2; font-size:14.5px; max-width:620px}
+.pro-tabs{list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px}
+@media (max-width:520px){ .pro-tabs{grid-template-columns:1fr} }
+.pro-tabs li{display:flex; gap:8px; align-items:flex-start; font-size:12.5px; color:#cdd8ec; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.09); border-radius:11px; padding:8px 10px}
+.pro-tabs b{color:#fff; font-weight:800}
+.pro-tabs span.num{font-size:10.5px; font-weight:900; color:#0b1730; background:#5eead4; border-radius:6px; padding:1px 5px; flex:none}
+.pro-cta{
+  display:inline-flex; align-items:center; gap:9px; margin-top:20px; background:#fff; color:#0b1730; font-weight:850; font-size:15px;
+  padding:14px 20px; border-radius:13px; box-shadow:0 14px 30px -14px rgba(0,0,0,.6); transition:transform .06s ease, box-shadow .15s ease;
+}
+.pro-cta:hover{text-decoration:none; transform:translateY(-1px); box-shadow:0 18px 36px -14px rgba(0,0,0,.7)}
+.pro-cta small{font-weight:700; color:#5b6782; font-size:12px}
+.pro-fine{margin-top:12px !important; font-size:12.5px !important; color:#93a4c4 !important}
+.pro-fine code{background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.15); padding:2px 6px; border-radius:6px; color:#fff; font-weight:700}
+.pro-side{position:relative; display:grid; gap:10px}
+.pro-stat{display:flex; justify-content:space-between; align-items:center; gap:12px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:13px; padding:12px 14px}
+.pro-stat span{font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:#8fa1c2}
+.pro-stat b{font-size:20px; font-weight:850; letter-spacing:-.02em; color:#fff; font-variant-numeric:tabular-nums}
+.pro-stat em{font-style:normal; font-size:11.5px; color:#6ee7d4; font-weight:700}
+
+/* ============ FAQ / Footer ============ */
+.faq{display:grid; gap:10px; margin-top:10px}
+.faq details{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:0 16px; box-shadow:var(--shadow-sm)}
+.faq summary{cursor:pointer; list-style:none; padding:14px 0; font-size:14.5px; font-weight:750; display:flex; justify-content:space-between; align-items:center; gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+"; font-size:19px; font-weight:600; color:var(--muted); line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .faq-a{padding:0 0 14px; color:var(--text-2); font-size:13.5px; max-width:88ch}
+.faq .faq-a code{background:var(--surface-3); border:1px solid var(--border); border-radius:5px; padding:1px 4px; font-size:12px}
+.site-footer{border-top:1px solid var(--border); padding:26px 0 46px; color:var(--muted); font-size:12.5px}
+.site-footer .foot-in{display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px}
+.site-footer a{color:var(--text-2)}
+.toast{
+  position:fixed; left:50%; bottom:24px; transform:translate(-50%, 16px); opacity:0; pointer-events:none;
+  background:var(--text); color:var(--bg); padding:10px 16px; border-radius:999px; font-size:13px; font-weight:700;
+  box-shadow:var(--shadow); transition:opacity .18s ease, transform .18s ease; z-index:60;
+}
+.toast.show{opacity:1; transform:translate(-50%, 0)}
+
+@media print{
+  .site-header, .toolbar, .theme-btn, #pro, .faq, .site-footer, .toast{display:none !important}
+  body{background:#fff}
+  .card, .kpi-card, .panel{box-shadow:none}
+}
+
+/* ============ UnitLens additions ============ */
+.calc-grid .c-prod{order:1}
+.calc-grid .c-fba{order:2}
+.calc-grid .c-dtc{order:3}
+.calc-grid .c-shared{order:4}
+@media (max-width:920px){
+  .calc-grid .c-prod{order:1}.calc-grid .c-fba{order:2}.calc-grid .c-dtc{order:3}.calc-grid .c-shared{order:4}
+}
+.panel.ch-amz{border-top:4px solid var(--c)}
+.panel.ch-dtc{border-top:4px solid var(--a)}
+.ch-dot{display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:8px; vertical-align:baseline}
+.ch-amz .ch-dot{background:var(--c)}
+.ch-dtc .ch-dot{background:var(--a)}
+.ch-tag{display:inline-block; font-size:10px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; padding:2px 7px; border-radius:999px; margin-left:7px; vertical-align:middle}
+.ch-amz .ch-tag{background:var(--c-soft); color:var(--c)}
+.ch-dtc .ch-tag{background:var(--a-soft); color:var(--a)}
+.bn-ads{display:block; margin-top:4px; font-weight:600; opacity:.95}
+.flow-seg.landed,.fl-item .dot.landed{background:#0ea5e9}
+.flow-seg.returns,.fl-item .dot.returns{background:#f59e0b}
+.flow-seg.ads,.fl-item .dot.ads{background:#8b5cf6}
+.flow-seg.fixed,.fl-item .dot.fixed{background:#94a3b8}
+.flow-seg.profit,.fl-item .dot.profit{background:#10b981}
+#comparePanel{margin-top:2px}
+.table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch}
+.compare-table{width:100%; min-width:520px; border-collapse:collapse; font-size:13px}
+.compare-table th,.compare-table td{padding:8px 10px; border-bottom:1px dashed var(--border); text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+.compare-table th:first-child,.compare-table td:first-child{text-align:left; white-space:normal; font-weight:600; color:var(--text-2)}
+.compare-table thead th{font-size:10.5px; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--muted); border-bottom:1px solid var(--border-strong)}
+.compare-table td.pos{color:var(--good); font-weight:800}
+.compare-table td.neg{color:var(--bad); font-weight:800}
+.compare-table tr.hero td{font-weight:850; background:var(--surface-2)}
+.compare-table tr:last-child td{border-bottom:none}
+@media print{ #comparePanel{display:block} }
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="UnitLens — Amazon FBA vs Shopify DTC Unit Economics Calculator">
+      <span class="brand-mark" aria-hidden="true">UL</span>
+      <span class="brand-name">UnitLens</span>
+      <span class="brand-sub">FBA vs Shopify Unit Economics</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#calc">Calculator</a>
+      <a class="hide-sm" href="#results">Results</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="nav-cta" href="#pro">Pro Workbook — $29</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark or light mode" title="Toggle theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <span class="eyebrow">Free · No signup · 100% in your browser</span>
+      <h1>What does one unit <span class="grad-text">really earn</span> — on Amazon or your own store?</h1>
+      <p class="lede">A free 2027 unit-economics calculator for Amazon FBA &amp; Shopify DTC sellers. Enter price, FOB, tariff %, FBA fees, ACoS or CAC and your return rate to see net profit per unit, net margin and break-even ROAS for both channels — live, in your browser.</p>
+      <div class="hero-chips" aria-hidden="true">
+        <span class="hero-chip">Landed cost + tariffs</span>
+        <span class="hero-chip">2027 FBA fees</span>
+        <span class="hero-chip">Referral fee</span>
+        <span class="hero-chip">ACoS / CAC</span>
+        <span class="hero-chip">Return rate</span>
+        <span class="hero-chip">Net margin</span>
+        <span class="hero-chip">Break-even ROAS</span>
+      </div>
+    </section>
+
+    <section class="block" id="calc" aria-labelledby="calcTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="calcTitle">Your SKU in numbers</h2>
+          <p>Everything recalculates as you type. The defaults are a sample private-label coffee set imported from China — replace them with your own.</p>
+        </div>
+        <div class="toolbar">
+          <button class="btn" id="resetBtn" type="button">↺ Reset to sample</button>
+          <button class="btn" id="shareBtn" type="button">🔗 Copy share link</button>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+          <article class="card c-prod" data-accent="a" aria-labelledby="cardProduct">
+            <div class="card-head"><span class="badge" aria-hidden="true">$</span><h3 class="card-title" id="cardProduct">Product &amp; landed cost</h3></div>
+            <p class="card-note">What one unit costs to make, move to the US and clear customs.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">List price</span><span class="field-unit">MSRP</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="price" type="text" inputmode="decimal" value="42.99" aria-label="List price" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Average discount</span><span class="field-unit">off list</span></span>
+                  <span class="input-wrap has-suf"><input data-key="discount" type="text" inputmode="decimal" value="8" aria-label="Average discount percent" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">FOB factory cost</span><span class="field-unit">per unit</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="fob" type="text" inputmode="decimal" value="6.20" aria-label="FOB factory cost per unit" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Freight, brokerage &amp; prep</span><span class="field-unit">per unit</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="freight" type="text" inputmode="decimal" value="2.40" aria-label="Freight, brokerage and prep per unit" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Tariff on FOB</span><span class="field-unit">% of FOB · duty stack</span></span>
+                  <span class="input-wrap has-suf"><input data-key="tariff" type="text" inputmode="decimal" value="40.9" aria-label="Tariff percentage on FOB" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Return rate</span><span class="field-unit">of orders</span></span>
+                  <span class="input-wrap has-suf"><input data-key="returns" type="text" inputmode="decimal" value="4.5" aria-label="Return rate percent" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+              </div>
+              <label class="field"><span class="field-top"><span class="field-label">Restock recovery</span><span class="field-unit">% of a returned unit's price you get back</span></span>
+                <span class="input-wrap has-suf"><input data-key="restock" type="text" inputmode="decimal" value="60" aria-label="Restock recovery percent" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+            </div>
+            <p class="card-hint">China tariff stack in Dec 2026: MFN duty + Section 301 list (often 25%) + <b>12.5% forced-labor duty</b> (China / Hong Kong, since Jul 24, 2026). The sample's 40.9% = 3.4% + 25% + 12.5%. Duty is assessed on the FOB value.</p>
+          </article>
+
+          <article class="card c-fba" data-accent="c" aria-labelledby="cardFba">
+            <div class="card-head"><span class="badge" aria-hidden="true">A</span><h3 class="card-title" id="cardFba">Amazon FBA — fees &amp; ads</h3></div>
+            <p class="card-note">The 2027 US fee stack: referral fee, fulfillment + surcharge, storage and advertising.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Referral fee</span><span class="field-unit">% of list price</span></span>
+                  <span class="input-wrap has-suf"><input data-key="referral" type="text" inputmode="decimal" value="15" aria-label="Amazon referral fee percent" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">FBA fulfillment fee</span><span class="field-unit">2027 card · pre-surcharge</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="fbaFee" type="text" inputmode="decimal" value="7.24" aria-label="FBA fulfillment fee before surcharge" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Fuel &amp; logistics surcharge</span><span class="field-unit">on fulfillment fee</span></span>
+                  <span class="input-wrap has-suf"><input data-key="fuel" type="text" inputmode="decimal" value="3.5" aria-label="FBA fuel and logistics surcharge percent" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Storage</span><span class="field-unit">per unit / month</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="storage" type="text" inputmode="decimal" value="0.302" aria-label="FBA storage cost per unit per month" autocomplete="off"></span></label>
+              </div>
+              <label class="field"><span class="field-top"><span class="field-label">Advertising (ACoS)</span><span class="field-unit">% of net revenue</span></span>
+                <span class="input-wrap has-suf"><input data-key="acos" type="text" inputmode="decimal" value="13" aria-label="Amazon advertising ACoS percent of net revenue" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+            </div>
+            <p class="card-hint">2027 US FBA rate card effective <b>Jan 15, 2027</b>; the 3.5% fuel &amp; logistics surcharge is added automatically (sample: $7.24 × 1.035 = $7.49). Storage from Feb 1, 2027 runs $0.78–$8.68 per cu ft by age (sample ≈ 0.25 cu ft → $0.30).</p>
+          </article>
+
+          <article class="card c-dtc" data-accent="b" aria-labelledby="cardDtc">
+            <div class="card-head"><span class="badge" aria-hidden="true">S</span><h3 class="card-title" id="cardDtc">Shopify DTC — direct costs</h3></div>
+            <p class="card-note">What it costs to take one order on your own store and get it to the door.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Payment processing</span><span class="field-unit">online card</span></span>
+                  <span class="input-wrap has-suf"><input data-key="payPct" type="text" inputmode="decimal" value="2.9" aria-label="Payment processing percent" autocomplete="off"><span class="adorn suf" aria-hidden="true">%</span></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Payment fixed fee</span><span class="field-unit">per order</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="payFixed" type="text" inputmode="decimal" value="0.30" aria-label="Payment fixed fee per order" autocomplete="off"></span></label>
+              </div>
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Shipping</span><span class="field-unit">per order · you pay</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="ship" type="text" inputmode="decimal" value="6.50" aria-label="Shipping cost per order" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Pick &amp; pack</span><span class="field-unit">per order</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="labor" type="text" inputmode="decimal" value="1.20" aria-label="Pick and pack labour per order" autocomplete="off"></span></label>
+              </div>
+              <label class="field"><span class="field-top"><span class="field-label">CAC</span><span class="field-unit">blended cost to win one order</span></span>
+                <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="cac" type="text" inputmode="decimal" value="22" aria-label="Shopify DTC customer acquisition cost per order" autocomplete="off"></span></label>
+            </div>
+            <p class="card-hint">Shopify Payments Basic: <b>2.9% + $0.30</b>. Put the Shopify plan fee ($39/mo monthly, $29/mo yearly) in monthly fixed costs. CAC is your blended paid + organic cost per order.</p>
+          </article>
+
+          <article class="card c-shared" data-accent="d" aria-labelledby="cardShared">
+            <div class="card-head"><span class="badge" aria-hidden="true">Σ</span><h3 class="card-title" id="cardShared">Fixed costs &amp; volume</h3></div>
+            <p class="card-note">Overhead both channels share, spread over the units you sell.</p>
+            <div class="fields">
+              <div class="mini-grid">
+                <label class="field"><span class="field-top"><span class="field-label">Monthly fixed costs</span><span class="field-unit">per month</span></span>
+                  <span class="input-wrap has-pre"><span class="adorn pre" aria-hidden="true">$</span><input data-key="fixed" type="text" inputmode="decimal" value="9000" aria-label="Monthly fixed costs" autocomplete="off"></span></label>
+                <label class="field"><span class="field-top"><span class="field-label">Monthly units sold</span><span class="field-unit">all SKUs</span></span>
+                  <span class="input-wrap"><input data-key="units" type="text" inputmode="decimal" value="1890" aria-label="Monthly units sold across all SKUs" autocomplete="off"></span></label>
+              </div>
+            </div>
+            <div class="test-box" id="infoBox">
+              <div class="tb-top"><span class="tb-pill" id="ibPill">Shared per unit</span><span class="tb-limit" id="ibLimit">fixed ÷ units</span></div>
+              <div class="tb-big" id="ibBig">Net revenue $39.55 · landed $11.14</div>
+              <div class="tb-sub" id="ibSub">Landed cost is 28.2% of net revenue · allocated fixed $4.76/unit</div>
+              <div class="tb-grid">
+                <div class="tb-cell"><span>Net revenue</span><b id="ibNetRev">$39.55</b></div>
+                <div class="tb-cell"><span>Landed cost</span><b id="ibLanded">$11.14</b></div>
+                <div class="tb-cell"><span>Tariff / duty</span><b id="ibDuty">$2.54</b></div>
+                <div class="tb-cell"><span>Fixed / unit</span><b id="ibFixed">$4.76</b></div>
+              </div>
+            </div>
+            <p class="card-hint">Allocated fixed cost = monthly fixed costs ÷ monthly units sold. Product cost, landed cost, returns and fixed overhead are the same whichever channel the unit sells through.</p>
+          </article>
+      </div>
+    </section>
+
+    <section class="block" id="results" aria-labelledby="resultsTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="resultsTitle">Your 2027 unit economics</h2>
+          <p id="resultsSub">Single SKU · 2027 fees &amp; tariffs · net revenue $39.55 · landed $11.14 — updates as you type.</p>
+        </div>
+      </div>
+
+      <div class="banner good" id="verdictBanner" role="status" aria-live="polite"></div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="split">
+        <div class="panel ch-amz" id="amzPanel">
+          <h3><span class="ch-dot" aria-hidden="true"></span>Amazon FBA<span class="ch-tag">per unit</span></h3>
+          <p class="p-sub">Referral fee, FBA fulfillment + surcharge, storage, returns, ACoS and allocated fixed cost.</p>
+          <dl class="ledger" id="amzLedger"></dl>
+          <div class="flow-wrap">
+            <div class="flow-title">Where the net revenue goes — Amazon FBA</div>
+            <div class="flow" id="amzFlow" aria-hidden="true"></div>
+            <div class="flow-legend" id="amzFlowLegend"></div>
+          </div>
+        </div>
+
+        <div class="panel ch-dtc" id="dtcPanel">
+          <h3><span class="ch-dot" aria-hidden="true"></span>Shopify DTC<span class="ch-tag">per unit</span></h3>
+          <p class="p-sub">Payment processing, shipping, pick &amp; pack, returns, CAC and allocated fixed cost.</p>
+          <dl class="ledger" id="dtcLedger"></dl>
+          <div class="flow-wrap">
+            <div class="flow-title">Where the net revenue goes — Shopify DTC</div>
+            <div class="flow" id="dtcFlow" aria-hidden="true"></div>
+            <div class="flow-legend" id="dtcFlowLegend"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="comparePanel">
+        <h3>Head-to-head — the same unit on both channels</h3>
+        <p class="p-sub">One SKU, one landed cost, one overhead pool. Only the channel costs, ads and break-even ceilings differ.</p>
+        <div class="table-scroll">
+          <table class="compare-table" id="compareTable">
+            <thead>
+              <tr><th scope="col">Per unit</th><th scope="col">Amazon FBA</th><th scope="col">Shopify DTC</th></tr>
+            </thead>
+            <tbody id="compareBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="note"><strong>How the maths works.</strong> Net revenue = list price × (1 − average discount). Landed cost = FOB + freight, brokerage &amp; prep + duty (FOB × tariff %). Amazon: referral fee = list price × referral % with the $0.30 minimum; FBA fee = rate-card fee × (1 + fuel &amp; logistics surcharge %); return loss = return rate × price × (1 − restock recovery %); <strong>CM1</strong> = net revenue − landed − referral − FBA − storage − return loss; ad spend = net revenue × ACoS; <strong>net profit</strong> = CM1 − ad spend − allocated fixed (monthly fixed ÷ monthly units). Shopify DTC: return loss = return rate × (price × (1 − restock recovery %) + shipping); payment = net revenue × payment % + fixed fee; contribution before CAC = net revenue − landed − return loss − payment − shipping − pick &amp; pack; net profit = contribution − CAC − allocated fixed. <strong>Break-even ACoS</strong> = CM1 ÷ net revenue; <strong>break-even ROAS</strong> = net revenue ÷ CM1 (1 ÷ break-even ACoS); for DTC the ceiling is the <strong>max CAC</strong> = contribution before CAC, with break-even ROAS = net revenue ÷ that contribution. Both are before fixed costs. Estimates only — not tax, accounting, legal or financial advice.</p>
+    </section>
+
+    <section id="pro" aria-labelledby="proTitle">
+      <div class="pro-card">
+        <div>
+          <span class="pro-kicker">Pro workbook · $29 → $21.75 · Excel + Google Sheets</span>
+          <h2 id="proTitle">2027 Amazon FBA &amp; Shopify Unit Economics, Tariff &amp; Inventory Cash Flow Model</h2>
+          <p>Selling more than one SKU — or need the cash side the free calculator leaves out? The 10-tab workbook models up to 8 SKUs: the full 2027 FBA fee card, the tariff stack by origin, age-based storage, reorder points &amp; PO cash, a 24-month cash forecast and a 9×9 price × landed-cost sensitivity matrix.</p>
+          <ul class="pro-tabs">
+            <li><span class="num">1</span><span><b>Dashboard</b> — 8 KPI tiles, SKU scorecard with health flags, weekly action list, 3 charts</span></li>
+            <li><span class="num">2</span><span><b>Setup</b> — cash, fixed costs, discount, growth, seasonality, DTC share, payment fees &amp; targets (Downside / Base / Upside)</span></li>
+            <li><span class="num">3</span><span><b>Unit Economics</b> — 8 SKUs side by side: CM1, CM2, net profit, margin, ROI, break-even ACoS &amp; ROAS, max landed &amp; max TACoS for your target margin</span></li>
+            <li><span class="num">4</span><span><b>Landed Cost &amp; Tariffs</b> — FOB, freight, MFN duty, Section 301, 12.5% forced-labor, brokerage &amp; prep + a +10-point tariff stress column</span></li>
+            <li><span class="num">5</span><span><b>FBA Fees 2027</b> — size tier, dimensional weight, price band, 20 weight bands, 3.5% fuel surcharge, storage by inventory age</span></li>
+            <li><span class="num">6</span><span><b>Inventory &amp; Reorder</b> — days of supply, reorder point, PO quantity &amp; cash, 28-day low-inventory-fee risk, DIO / DPO / DSO / CCC</span></li>
+            <li><span class="num">7</span><span><b>24-Month Forecast</b> — revenue, landed COGS, Amazon fees, storage, returns, ads, fixed, tax reserve, inventory &amp; ending cash</span></li>
+            <li><span class="num">8</span><span><b>Scenarios &amp; What-If</b> — 3 scenarios, 7 profit levers, 9×9 sensitivity matrix, Amazon FBA vs Shopify DTC vs wholesale comparison</span></li>
+            <li><span class="num">9</span><span><b>Playbook &amp; Rates 2027</b> — supplier PO checklist, Monday inventory routine, 2027 fee &amp; compliance calendar, every rate &amp; source</span></li>
+            <li><span class="num">✓</span><span><b>Ready to use</b> — 6-SKU worked sample, dropdowns, conditional formatting &amp; charts; 1,582 formulas checked · 0 errors</span></li>
+          </ul>
+          <a class="pro-cta" id="proBuyBtn" href="https://cube941.gumroad.com/l/2027-amazon-fba-shopify-unit-economics-model/FBA2027" target="_blank" rel="noopener">
+            Get the Workbook <small>— $29 → $21.75 launch price · instant download</small>
+          </a>
+          <p class="pro-fine">Launch offer: code <code>FBA2027</code> is applied automatically — 25% off ($29 → $21.75). 30-day money-back guarantee.</p>
+        </div>
+        <div class="pro-side" aria-hidden="true">
+          <div class="pro-stat"><span>SKUs</span><b>8 <em>side by side</em></b></div>
+          <div class="pro-stat"><span>Workbook tabs</span><b>10 <em>+ hidden lists</em></b></div>
+          <div class="pro-stat"><span>Formulas checked</span><b>1,582 <em>0 errors</em></b></div>
+          <div class="pro-stat"><span>Cash forecast</span><b>24 <em>months</em></b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq" aria-labelledby="faqTitle">
+      <div class="sec-head">
+        <div>
+          <h2 id="faqTitle">FBA &amp; Shopify unit economics FAQ</h2>
+          <p>What the numbers include — and what they leave out.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>How is net profit per unit calculated?</summary>
+          <div class="faq-a">Net revenue = list price × (1 − average discount). From that, subtract landed cost (FOB + freight, brokerage &amp; prep + tariff), channel costs — Amazon referral fee, FBA fulfillment fee incl. 3.5% surcharge, storage and return loss, or Shopify payment processing, shipping, pick &amp; pack and return loss — then advertising (ACoS) or CAC, and the allocated fixed cost (monthly fixed costs ÷ monthly units). Net margin = net profit per unit ÷ net revenue.</div>
+        </details>
+        <details>
+          <summary>How are landed cost and the tariff calculated?</summary>
+          <div class="faq-a">Landed cost = FOB + freight, brokerage &amp; prep + duty, where <b>duty = FOB × tariff %</b>. For China in December 2026 the stack is MFN duty (about 0–8%) + Section 301 list duty (commonly 25%) + the <b>12.5% forced-labor duty</b> (China / Hong Kong, since July 24, 2026) — the sample's 40.9% is 3.4% + 25% + 12.5%. The proposed 20% excess-capacity tariff is not included. Confirm your HTS classification with a licensed customs broker.</div>
+        </details>
+        <details>
+          <summary>How does return loss work?</summary>
+          <div class="faq-a">Return loss = return rate × the value you do not recover on a returned unit. On Amazon that is <code>price × (1 − restock recovery %)</code>. On Shopify DTC you also lose the outbound shipping you already paid: <code>return rate × (price × (1 − restock recovery %) + shipping per order)</code>.</div>
+        </details>
+        <details>
+          <summary>What is break-even ROAS and break-even ACoS?</summary>
+          <div class="faq-a"><b>Break-even ACoS = contribution before advertising (CM1) ÷ net revenue</b> — the most you can spend on ads as a percentage of revenue before the unit loses money, before fixed costs. <b>Break-even ROAS = 1 ÷ break-even ACoS</b> (net revenue ÷ CM1). For Shopify DTC the same ceiling is the <b>maximum CAC per order</b> (contribution before CAC), and break-even ROAS = net revenue ÷ that contribution. Fixed costs are not included, so you still need enough orders to cover them.</div>
+        </details>
+        <details>
+          <summary>Does the FBA fulfillment fee include the 2027 surcharge?</summary>
+          <div class="faq-a">Enter the 2027 FBA fulfillment fee from the rate card (effective <b>January 15, 2027</b> — non-peak, standard size, by weight band and price band). The calculator adds the <b>3.5% fuel &amp; logistics surcharge</b> automatically. Sample: $7.24 × 1.035 = $7.49.</div>
+        </details>
+        <details>
+          <summary>Is the referral fee based on list price or net revenue?</summary>
+          <div class="faq-a">The referral fee is charged on the sale price before your average discount, with the $0.30 per-item minimum, matching how Amazon bills it. Enter your category's rate — 15% for Home &amp; Kitchen, Sports &amp; Outdoors, Pet Supplies, Tools and many more; 8% for Consumer Electronics, Computers or Full-size Appliances; tiered rates for Clothing, Jewelry, Furniture and Appliances. The Pro workbook has all 31 US categories built in.</div>
+        </details>
+        <details>
+          <summary>What does the Shopify DTC side include?</summary>
+          <div class="faq-a">Shopify Payments Basic online card rate (<b>2.9% + $0.30</b> per order), your shipping cost per order, pick/pack labour per order and a blended CAC per order. The Shopify plan fee ($39/mo on monthly billing or $29/mo yearly) belongs in monthly fixed costs.</div>
+        </details>
+        <details>
+          <summary>Why does Amazon win or lose in the sample?</summary>
+          <div class="faq-a">With a $42.99 list price, 8% average discount, $11.14 landed cost and 13% ACoS, Amazon FBA retains <b>$3.49 per unit (8.8% net margin)</b> after $4.76 of allocated fixed cost. Shopify DTC at a $22 CAC loses <b>$8.56 per unit (−21.6%)</b> because the CAC is above the $18.20 break-even CAC.</div>
+        </details>
+        <details>
+          <summary>Does this calculator model aged storage or low-inventory fees?</summary>
+          <div class="faq-a">It takes a storage cost per unit per month, so enter the 2027 blended rate for your inventory age (from February 1, 2027: $0.78 / $2.78 / $6.68 / $7.68 / $8.68 per cubic foot by age, plus the October–December add-on of $1.62; the sample is about $0.30 per unit). Age-based storage tables, the 28-day low-inventory-fee flag and reorder points are in the Pro workbook.</div>
+        </details>
+        <details>
+          <summary>Is my data sent anywhere?</summary>
+          <div class="faq-a">No. The calculator is a single HTML file with no server, no CDN and no analytics. All calculations run in your browser, and an optional share link encodes your inputs in the URL itself.</div>
+        </details>
+        <details>
+          <summary>Is there a spreadsheet version for my whole catalog?</summary>
+          <div class="faq-a">Yes. The <a href="#pro">2027 Amazon FBA &amp; Shopify Unit Economics, Tariff &amp; Inventory Cash Flow Model</a> is a $29 Excel + Google Sheets workbook (10 tabs, up to 8 SKUs): the 2027 FBA fee card, tariff stack, age-based storage, reorder points and PO cash, a 24-month cash forecast and a 9×9 price × landed-cost sensitivity matrix. Launch code <code>FBA2027</code> takes 25% off ($29 → $21.75).</div>
+        </details>
+        <details>
+          <summary>Is this tax, accounting or financial advice?</summary>
+          <div class="faq-a">No. It is a planning and estimating tool built on published 2027 rate cards and December 2026 tariff rules. Tax, accounting, legal and customs treatment depend on your own facts — confirm HTS classification with a licensed customs broker and your numbers with a qualified professional.</div>
+        </details>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-in">
+    <div>© 2027 UnitLens · Free Amazon FBA vs Shopify DTC unit-economics, tariff &amp; break-even ROAS calculator. Estimates only — not tax, accounting, legal or financial advice.</div>
+    <div>Private by design: no signup, no cookies, no tracking. <a href="#pro">Pro workbook — $29</a><br>More free tools: <a href="https://94cube-sys.github.io/small-business-margin-calculator/">MarginLens</a> · <a href="https://94cube-sys.github.io/str-profit-tax-calculator/">RentalLens</a> · <a href="https://94cube-sys.github.io/job-offer-comparison-calculator/">OfferLens</a> · <a href="https://94cube-sys.github.io/creator-profit-calculator/">Creator profit</a></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var DEFAULTS = {
+    price:'42.99', discount:'8', fob:'6.20', freight:'2.40', tariff:'40.9', returns:'4.5', restock:'60',
+    referral:'15', fbaFee:'7.24', fuel:'3.5', storage:'0.302', acos:'13',
+    payPct:'2.9', payFixed:'0.30', ship:'6.50', labor:'1.20', cac:'22',
+    fixed:'9000', units:'1890'
+  };
+  var KEYS = Object.keys(DEFAULTS);
+  var state = {};
+  KEYS.forEach(function(k){ state[k] = DEFAULTS[k]; });
+  var toastTimer = null;
+
+  function $(sel, root){ return (root || document).querySelector(sel); }
+
+  function toNum(v){
+    if (typeof v === 'number') return isFinite(v) ? v : 0;
+    var n = parseFloat(String(v == null ? '' : v).replace(/[,$%\s]/g, ''));
+    return isFinite(n) ? n : 0;
+  }
+  function clamp0(n){ return n < 0 ? 0 : n; }
+
+  function fmtMoney2(n){
+    if (n == null || !isFinite(n)) return '—';
+    var cents = Math.round(Math.abs(n) * 100);
+    var neg = n < 0 && cents !== 0;
+    return (neg ? '−' : '') + '$' + (cents / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtMoney0(n){
+    if (n == null || !isFinite(n)) return '—';
+    var neg = n < 0;
+    var rounded = Math.round(Math.abs(n));
+    return (neg && rounded !== 0 ? '−' : '') + '$' + rounded.toLocaleString('en-US');
+  }
+  function fmtPct1(n){
+    if (n == null || !isFinite(n)) return '—';
+    var s = Math.abs(n).toFixed(1);
+    return ((n < 0 && s !== '0.0') ? '−' : '') + s + '%';
+  }
+  function fmtX2(n){
+    if (n == null || !isFinite(n)) return '—';
+    return (Math.round(n * 100) / 100).toFixed(2) + 'x';
+  }
+  function fmtNum(n){
+    if (n == null || !isFinite(n)) return '—';
+    var r = Math.round(n * 10) / 10;
+    return (r % 1 === 0 ? r.toFixed(0) : r.toFixed(1));
+  }
+
+  function compute(){
+    var price = clamp0(toNum(state.price));
+    var discount = Math.min(100, clamp0(toNum(state.discount)));
+    var fob = clamp0(toNum(state.fob));
+    var freight = clamp0(toNum(state.freight));
+    var tariff = clamp0(toNum(state.tariff));
+    var returns = Math.min(100, clamp0(toNum(state.returns)));
+    var restock = Math.min(100, clamp0(toNum(state.restock)));
+    var referral = clamp0(toNum(state.referral));
+    var fbaFee = clamp0(toNum(state.fbaFee));
+    var fuel = clamp0(toNum(state.fuel));
+    var storage = clamp0(toNum(state.storage));
+    var acos = clamp0(toNum(state.acos));
+    var payPct = clamp0(toNum(state.payPct));
+    var payFixed = clamp0(toNum(state.payFixed));
+    var ship = clamp0(toNum(state.ship));
+    var labor = clamp0(toNum(state.labor));
+    var cac = clamp0(toNum(state.cac));
+    var fixed = clamp0(toNum(state.fixed));
+    var units = clamp0(toNum(state.units));
+
+    var netRev = price * (1 - discount / 100);
+    var duty = fob * tariff / 100;
+    var landed = fob + freight + duty;
+    var alloc = units > 0 ? fixed / units : 0;
+
+    // Returns
+    var unrecoveredAmz = price * (1 - restock / 100);
+    var retAmz = returns / 100 * unrecoveredAmz;
+    var unrecoveredDtc = price * (1 - restock / 100) + ship;
+    var retDtc = returns / 100 * unrecoveredDtc;
+
+    // Amazon FBA
+    var refFee = Math.max(0.30, price * referral / 100);
+    var fbaTotal = fbaFee * (1 + fuel / 100);
+    var amzFees = refFee + fbaTotal + storage;
+    var amzCM1 = netRev - landed - refFee - fbaTotal - storage - retAmz;
+    var amzAds = netRev * acos / 100;
+    var amzCM2 = amzCM1 - amzAds;
+    var amzNet = amzCM2 - alloc;
+    var amzMargin = netRev > 0 ? amzNet / netRev * 100 : 0;
+    var amzRoi = landed > 0 ? amzNet / landed * 100 : 0;
+    var amzBeAcos = netRev > 0 ? amzCM1 / netRev * 100 : 0;
+    var amzBeRoas = amzCM1 > 0 ? netRev / amzCM1 : 0;
+    var amzMonthly = amzNet * units;
+
+    // Shopify DTC
+    var dtcPay = netRev * payPct / 100 + payFixed;
+    var dtcFees = dtcPay + ship + labor;
+    var dtcContribution = netRev - landed - retDtc - dtcPay - ship - labor;
+    var dtcCM2 = dtcContribution - cac;
+    var dtcNet = dtcCM2 - alloc;
+    var dtcMargin = netRev > 0 ? dtcNet / netRev * 100 : 0;
+    var dtcRoi = landed > 0 ? dtcNet / landed * 100 : 0;
+    var dtcBeRoas = dtcContribution > 0 ? netRev / dtcContribution : 0;
+    var dtcBeCac = dtcContribution;
+    var dtcMonthly = dtcNet * units;
+
+    return {
+      price:price, discount:discount, fob:fob, freight:freight, tariff:tariff, returns:returns, restock:restock,
+      referral:referral, fbaFee:fbaFee, fuel:fuel, storage:storage, acos:acos,
+      payPct:payPct, payFixed:payFixed, ship:ship, labor:labor, cac:cac, fixed:fixed, units:units,
+      netRev:netRev, duty:duty, landed:landed, alloc:alloc,
+      unrecoveredAmz:unrecoveredAmz, retAmz:retAmz, unrecoveredDtc:unrecoveredDtc, retDtc:retDtc,
+      refFee:refFee, fbaTotal:fbaTotal, amzFees:amzFees, amzCM1:amzCM1, amzAds:amzAds, amzCM2:amzCM2,
+      amzNet:amzNet, amzMargin:amzMargin, amzRoi:amzRoi, amzBeAcos:amzBeAcos, amzBeRoas:amzBeRoas, amzMonthly:amzMonthly,
+      dtcPay:dtcPay, dtcFees:dtcFees, dtcContribution:dtcContribution, dtcCM2:dtcCM2, dtcNet:dtcNet,
+      dtcMargin:dtcMargin, dtcRoi:dtcRoi, dtcBeRoas:dtcBeRoas, dtcBeCac:dtcBeCac, dtcMonthly:dtcMonthly
+    };
+  }
+
+  function row(label, sub, value, cls){
+    return '<div class="l-row' + (cls ? ' ' + cls : '') + '"><dt>' + label + (sub ? '<span class="l-sub">' + sub + '</span>' : '') + '</dt><dd>' + value + '</dd></div>';
+  }
+
+  function renderBanner(r){
+    var el = $('#verdictBanner');
+    var amz = fmtMoney2(r.amzNet), dtc = fmtMoney2(r.dtcNet);
+    var amzM = fmtPct1(r.amzMargin), dtcM = fmtPct1(r.dtcMargin);
+    var diff = Math.abs(r.amzNet - r.dtcNet);
+    var leader = r.amzNet >= r.dtcNet ? 'Amazon FBA' : 'Shopify DTC';
+    var cls, head;
+    if (r.amzNet >= 0 && r.dtcNet >= 0) {
+      cls = 'good';
+      head = '<b>Both channels clear their costs.</b> Amazon FBA nets ' + amz + '/unit (' + amzM + ') and Shopify DTC nets ' + dtc + '/unit (' + dtcM + '). ' + leader + ' is ahead by ' + fmtMoney2(diff) + '/unit.';
+    } else if (r.amzNet >= 0 || r.dtcNet >= 0) {
+      cls = 'warn';
+      var winName = r.amzNet >= 0 ? 'Amazon FBA' : 'Shopify DTC';
+      var winVal = r.amzNet >= 0 ? amz : dtc;
+      var winM = r.amzNet >= 0 ? amzM : dtcM;
+      var loseName = r.amzNet >= 0 ? 'Shopify DTC' : 'Amazon FBA';
+      var loseVal = fmtMoney2(Math.abs(r.amzNet >= 0 ? r.dtcNet : r.amzNet));
+      var loseM = r.amzNet >= 0 ? dtcM : amzM;
+      head = '<b>' + winName + ' is the only channel covering its costs.</b> It nets ' + winVal + '/unit (' + winM + '); ' + loseName + ' loses ' + loseVal + '/unit (' + loseM + ').';
+    } else {
+      cls = 'bad';
+      head = '<b>Neither channel covers its costs at these inputs.</b> Amazon FBA loses ' + fmtMoney2(Math.abs(r.amzNet)) + '/unit (' + amzM + '); Shopify DTC loses ' + fmtMoney2(Math.abs(r.dtcNet)) + '/unit (' + dtcM + ').';
+    }
+    var ads = [];
+    if (r.netRev > 0) {
+      if (r.amzCM1 > 0) {
+        ads.push('Amazon ACoS ' + fmtPct1(r.acos) + ' vs ' + fmtPct1(r.amzBeAcos) + ' break-even (' + (r.acos <= r.amzBeAcos ? 'inside' : 'over') + ').');
+      } else {
+        ads.push('Amazon FBA loses money before ads — no ACoS works.');
+      }
+      if (r.dtcContribution > 0) {
+        ads.push('DTC CAC ' + fmtMoney2(r.cac) + ' vs ' + fmtMoney2(r.dtcBeCac) + ' break-even CAC (' + (r.cac <= r.dtcBeCac ? 'inside' : 'over by ' + fmtMoney2(r.cac - r.dtcBeCac)) + ').');
+      } else {
+        ads.push('Shopify DTC loses money before CAC — no CAC works.');
+      }
+    }
+    el.className = 'banner ' + cls;
+    el.innerHTML = '<span class="bn-ico" aria-hidden="true">' + (cls === 'good' ? '✓' : (cls === 'warn' ? '⚠' : '✕')) + '</span><span>' + head + ' <span class="bn-ads">Ad check: ' + ads.join(' ') + '</span></span>';
+  }
+
+  function renderKpis(r){
+    var html = '';
+    html += '<div class="kpi-card"><div class="kpi-label">Amazon FBA net profit / unit</div><div class="kpi-value' + (r.amzNet < 0 ? ' neg' : ' pos') + '" id="kpiAmzNet">' + fmtMoney2(r.amzNet) + '</div><div class="kpi-sub">' + fmtPct1(r.amzMargin) + ' net margin · ROI on landed ' + fmtPct1(r.amzRoi) + '</div></div>';
+    html += '<div class="kpi-card"><div class="kpi-label">Shopify DTC net profit / unit</div><div class="kpi-value' + (r.dtcNet < 0 ? ' neg' : ' pos') + '" id="kpiDtcNet">' + fmtMoney2(r.dtcNet) + '</div><div class="kpi-sub">' + fmtPct1(r.dtcMargin) + ' net margin · CAC ' + fmtMoney2(r.cac) + '</div></div>';
+    html += '<div class="kpi-card"><div class="kpi-label">Amazon break-even ROAS</div><div class="kpi-value" id="kpiAmzRoas">' + (r.amzCM1 > 0 ? fmtX2(r.netRev / r.amzCM1) : '—') + '</div><div class="kpi-sub">max ACoS ' + fmtPct1(r.amzBeAcos) + ' · current ' + fmtPct1(r.acos) + '</div></div>';
+    html += '<div class="kpi-card"><div class="kpi-label">Shopify DTC break-even ROAS</div><div class="kpi-value" id="kpiDtcRoas">' + (r.dtcContribution > 0 ? fmtX2(r.netRev / r.dtcContribution) : '—') + '</div><div class="kpi-sub">max CAC ' + fmtMoney2(r.dtcBeCac) + ' · current ' + fmtMoney2(r.cac) + '</div></div>';
+    $('#kpiGrid').innerHTML = html;
+  }
+
+  function renderAmz(r){
+    var h = '';
+    h += row('List price', 'before average discount', fmtMoney2(r.price));
+    h += row('Net revenue', 'list price × (1 − ' + fmtPct1(r.discount) + ' discount)', fmtMoney2(r.netRev), 'total');
+    h += row('Landed cost', 'FOB ' + fmtMoney2(r.fob) + ' + freight &amp; prep ' + fmtMoney2(r.freight) + ' + duty ' + fmtMoney2(r.duty), '−' + fmtMoney2(r.landed));
+    h += row('Duty &amp; tariffs', fmtPct1(r.tariff) + ' of FOB ' + fmtMoney2(r.fob), '−' + fmtMoney2(r.duty), 'sub-row');
+    h += row('Referral fee', fmtPct1(r.referral) + ' of list price · $0.30 minimum', '−' + fmtMoney2(r.refFee));
+    h += row('FBA fulfillment fee', fmtMoney2(r.fbaFee) + ' rate card × ' + (1 + r.fuel / 100).toFixed(3) + ' fuel &amp; logistics surcharge', '−' + fmtMoney2(r.fbaTotal));
+    h += row('Storage', 'per unit per month', '−' + fmtMoney2(r.storage));
+    h += row('Return loss', fmtPct1(r.returns) + ' returns × ' + fmtMoney2(r.unrecoveredAmz) + ' unrecovered per return', '−' + fmtMoney2(r.retAmz));
+    h += row('CM1 — contribution before ads', 'after landed cost, fees, storage &amp; returns', fmtMoney2(r.amzCM1), 'total' + (r.amzCM1 < 0 ? ' neg' : ''));
+    h += row('Advertising (ACoS)', fmtPct1(r.acos) + ' of net revenue', '−' + fmtMoney2(r.amzAds));
+    h += row('CM2 — contribution after ads', 'before allocated fixed costs', fmtMoney2(r.amzCM2), 'total' + (r.amzCM2 < 0 ? ' neg' : ''));
+    h += row('Allocated fixed cost', fmtMoney0(r.fixed) + ' ÷ ' + fmtNum(r.units) + ' units', '−' + fmtMoney2(r.alloc));
+    h += row('Net profit per unit', fmtPct1(r.amzMargin) + ' net margin · ROI on landed ' + fmtPct1(r.amzRoi), fmtMoney2(r.amzNet), 'hero-row' + (r.amzNet < 0 ? ' neg' : ''));
+    h += row('Monthly profit at ' + fmtNum(r.units) + ' units', '', fmtMoney0(r.amzMonthly), r.amzMonthly < 0 ? 'neg' : 'pos');
+    h += row('Break-even ACoS', 'CM1 ÷ net revenue · current ACoS ' + fmtPct1(r.acos), fmtPct1(r.amzBeAcos));
+    h += row('Break-even ROAS', '1 ÷ break-even ACoS', r.amzCM1 > 0 ? fmtX2(r.netRev / r.amzCM1) : '—');
+    $('#amzLedger').innerHTML = h;
+  }
+
+  function renderDtc(r){
+    var h = '';
+    h += row('List price', 'before average discount', fmtMoney2(r.price));
+    h += row('Net revenue', 'list price × (1 − ' + fmtPct1(r.discount) + ' discount)', fmtMoney2(r.netRev), 'total');
+    h += row('Landed cost', 'FOB ' + fmtMoney2(r.fob) + ' + freight &amp; prep ' + fmtMoney2(r.freight) + ' + duty ' + fmtMoney2(r.duty), '−' + fmtMoney2(r.landed));
+    h += row('Duty &amp; tariffs', fmtPct1(r.tariff) + ' of FOB ' + fmtMoney2(r.fob), '−' + fmtMoney2(r.duty), 'sub-row');
+    h += row('Return loss', fmtPct1(r.returns) + ' × (' + fmtMoney2(r.unrecoveredAmz) + ' + ' + fmtMoney2(r.ship) + ' outbound shipping)', '−' + fmtMoney2(r.retDtc));
+    h += row('Payment processing', fmtPct1(r.payPct) + ' + ' + fmtMoney2(r.payFixed) + ' per order', '−' + fmtMoney2(r.dtcPay));
+    h += row('Shipping (you pay)', 'per order', '−' + fmtMoney2(r.ship));
+    h += row('Pick &amp; pack', 'per order', '−' + fmtMoney2(r.labor));
+    h += row('Contribution before CAC', 'after landed cost, returns &amp; direct costs', fmtMoney2(r.dtcContribution), 'total' + (r.dtcContribution < 0 ? ' neg' : ''));
+    h += row('CAC', 'blended cost to win one order', '−' + fmtMoney2(r.cac));
+    h += row('CM2 — contribution after CAC', 'before allocated fixed costs', fmtMoney2(r.dtcCM2), 'total' + (r.dtcCM2 < 0 ? ' neg' : ''));
+    h += row('Allocated fixed cost', fmtMoney0(r.fixed) + ' ÷ ' + fmtNum(r.units) + ' units', '−' + fmtMoney2(r.alloc));
+    h += row('Net profit per unit', fmtPct1(r.dtcMargin) + ' net margin · ROI on landed ' + fmtPct1(r.dtcRoi), fmtMoney2(r.dtcNet), 'hero-row' + (r.dtcNet < 0 ? ' neg' : ''));
+    h += row('Monthly profit at ' + fmtNum(r.units) + ' units', '', fmtMoney0(r.dtcMonthly), r.dtcMonthly < 0 ? 'neg' : 'pos');
+    h += row('Break-even CAC', 'contribution before CAC · current CAC ' + fmtMoney2(r.cac), fmtMoney2(r.dtcBeCac));
+    h += row('Break-even ROAS', 'net revenue ÷ contribution before CAC', r.dtcContribution > 0 ? fmtX2(r.netRev / r.dtcContribution) : '—');
+    $('#dtcLedger').innerHTML = h;
+  }
+
+  function renderFlow(flowId, legendId, segs, netRev){
+    var costBase = 0, pos = 0;
+    segs.forEach(function(s){
+      if (s[0] === 'profit') pos = Math.max(0, s[2]);
+      else costBase += Math.max(0, s[2]);
+    });
+    var base = costBase + pos;
+    if (base <= 0) base = 1;
+    var h = '', lg = '';
+    segs.forEach(function(s){
+      var w = s[0] === 'profit' && s[2] < 0 ? 0 : Math.max(0, s[2]) / base * 100;
+      w = Math.max(0, Math.min(100, w));
+      h += '<div class="flow-seg ' + s[0] + '" style="width:' + w.toFixed(1) + '%"></div>';
+      var pct = netRev > 0 ? s[2] / netRev * 100 : 0;
+      lg += '<div class="fl-item"><span class="dot ' + s[0] + '"></span>' + s[1] + '<b>' + fmtMoney2(s[2]) + '</b><span class="pct">' + fmtPct1(pct) + '</span></div>';
+    });
+    $('#' + flowId).innerHTML = h;
+    $('#' + legendId).innerHTML = lg;
+  }
+
+  function renderFlows(r){
+    renderFlow('amzFlow', 'amzFlowLegend', [
+      ['landed', 'Landed cost', r.landed],
+      ['fees', 'Referral + FBA + storage', r.amzFees],
+      ['returns', 'Return loss', r.retAmz],
+      ['ads', 'Advertising (ACoS)', r.amzAds],
+      ['fixed', 'Allocated fixed', r.alloc],
+      ['profit', 'Net profit', r.amzNet]
+    ], r.netRev);
+    renderFlow('dtcFlow', 'dtcFlowLegend', [
+      ['landed', 'Landed cost', r.landed],
+      ['fees', 'Payment + ship + pick/pack', r.dtcFees],
+      ['returns', 'Return loss', r.retDtc],
+      ['ads', 'CAC', r.cac],
+      ['fixed', 'Allocated fixed', r.alloc],
+      ['profit', 'Net profit', r.dtcNet]
+    ], r.netRev);
+  }
+
+  function renderCompare(r){
+    function cls(n){ return n < 0 ? 'neg' : 'pos'; }
+    var rows = [
+      ['Net revenue per unit', fmtMoney2(r.netRev), fmtMoney2(r.netRev), ''],
+      ['Landed cost (incl. tariff)', '−' + fmtMoney2(r.landed), '−' + fmtMoney2(r.landed), ''],
+      ['Channel fees', '−' + fmtMoney2(r.amzFees), '−' + fmtMoney2(r.dtcFees), ''],
+      ['Return loss', '−' + fmtMoney2(r.retAmz), '−' + fmtMoney2(r.retDtc), ''],
+      ['Ad spend / CAC', '−' + fmtMoney2(r.amzAds), '−' + fmtMoney2(r.cac), ''],
+      ['Allocated fixed cost', '−' + fmtMoney2(r.alloc), '−' + fmtMoney2(r.alloc), ''],
+      ['Net profit per unit', fmtMoney2(r.amzNet), fmtMoney2(r.dtcNet), 'hero'],
+      ['Net margin', fmtPct1(r.amzMargin), fmtPct1(r.dtcMargin), ''],
+      ['ROI on landed cost', fmtPct1(r.amzRoi), fmtPct1(r.dtcRoi), ''],
+      ['Break-even ROAS', r.amzCM1 > 0 ? fmtX2(r.netRev / r.amzCM1) : '—', r.dtcContribution > 0 ? fmtX2(r.netRev / r.dtcContribution) : '—', ''],
+      ['Break-even ACoS / max CAC', fmtPct1(r.amzBeAcos), fmtMoney2(r.dtcBeCac), ''],
+      ['Monthly profit at ' + fmtNum(r.units) + ' units', fmtMoney0(r.amzMonthly), fmtMoney0(r.dtcMonthly), '']
+    ];
+    var h = '';
+    rows.forEach(function(x){
+      var c = x[3] === 'hero' ? 'hero' : '';
+      var aCls = x[3] === 'hero' ? ' ' + cls(r.amzNet) : '';
+      var dCls = x[3] === 'hero' ? ' ' + cls(r.dtcNet) : '';
+      h += '<tr class="' + c + '"><td>' + x[0] + '</td><td class="' + aCls.trim() + '">' + x[1] + '</td><td class="' + dCls.trim() + '">' + x[2] + '</td></tr>';
+    });
+    $('#compareBody').innerHTML = h;
+  }
+
+  function renderInfo(r){
+    $('#ibNetRev').textContent = fmtMoney2(r.netRev);
+    $('#ibLanded').textContent = fmtMoney2(r.landed);
+    $('#ibDuty').textContent = fmtMoney2(r.duty);
+    $('#ibFixed').textContent = fmtMoney2(r.alloc);
+    $('#ibBig').textContent = 'Net revenue ' + fmtMoney2(r.netRev) + ' · landed ' + fmtMoney2(r.landed);
+    var ratio = r.netRev > 0 ? r.landed / r.netRev * 100 : 0;
+    $('#ibSub').textContent = 'Landed cost is ' + fmtPct1(ratio) + ' of net revenue · allocated fixed ' + fmtMoney2(r.alloc) + '/unit';
+    $('#resultsSub').textContent = 'Single SKU · 2027 fees & tariffs · net revenue ' + fmtMoney2(r.netRev) + ' · landed ' + fmtMoney2(r.landed) + ' (' + fmtPct1(ratio) + ') · ' + fmtNum(r.units) + ' units/mo — updates as you type.';
+  }
+
+  function render(){
+    var r = compute();
+    renderBanner(r);
+    renderKpis(r);
+    renderAmz(r);
+    renderDtc(r);
+    renderFlows(r);
+    renderCompare(r);
+    renderInfo(r);
+  }
+
+  // ---- inputs ----
+  function syncInputsFromState(){
+    KEYS.forEach(function(k){
+      var el = document.querySelector('[data-key="' + k + '"]');
+      if (el) el.value = state[k];
+    });
+  }
+
+  document.addEventListener('input', function(e){
+    var t = e.target;
+    var key = t && t.getAttribute ? t.getAttribute('data-key') : null;
+    if (!key || !(key in DEFAULTS)) return;
+    state[key] = t.value;
+    render();
+  });
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    var key = t && t.getAttribute ? t.getAttribute('data-key') : null;
+    if (!key || !(key in DEFAULTS)) return;
+    state[key] = t.value;
+    render();
+  });
+
+  $('#resetBtn').addEventListener('click', function(){
+    KEYS.forEach(function(k){ state[k] = DEFAULTS[k]; });
+    syncInputsFromState();
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    render();
+    showToast('Reset to the sample SKU');
+  });
+
+  function encodeState(){
+    var payload = {};
+    KEYS.forEach(function(k){ payload[k] = state[k]; });
+    return btoa(unescape(encodeURIComponent(JSON.stringify(payload)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function decodeState(s){
+    try {
+      var b64 = s.replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      var payload = JSON.parse(decodeURIComponent(escape(atob(b64))));
+      if (!payload || typeof payload !== 'object') return false;
+      KEYS.forEach(function(k){
+        if (payload[k] !== undefined && payload[k] !== null) state[k] = String(payload[k]);
+      });
+      return true;
+    } catch (err){ return false; }
+  }
+
+  $('#shareBtn').addEventListener('click', function(){
+    var url = location.origin + location.pathname + location.search + '#s=' + encodeState();
+    var done = function(){ showToast('Share link copied to clipboard'); };
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ window.prompt('Copy this link:', url); });
+    } else {
+      window.prompt('Copy this link:', url);
+    }
+    try { history.replaceState(null, '', '#s=' + encodeState()); } catch (err){}
+  });
+
+  function showToast(msg){
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  // ---- theme ----
+  var themeBtn = $('#themeBtn');
+  function resolvedTheme(){
+    var t = document.documentElement.getAttribute('data-theme');
+    if (t === 'light' || t === 'dark') return t;
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  function applyStoredTheme(){
+    var saved = null;
+    try { saved = localStorage.getItem('unitlens-theme'); } catch (err){}
+    document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : 'auto');
+    themeBtn.textContent = resolvedTheme() === 'dark' ? '☀' : '◐';
+  }
+  themeBtn.addEventListener('click', function(){
+    var next = resolvedTheme() === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('unitlens-theme', next); } catch (err){}
+    themeBtn.textContent = next === 'dark' ? '☀' : '◐';
+  });
+
+  // ---- init ----
+  var hash = location.hash || '';
+  if (hash.indexOf('#s=') === 0) decodeState(hash.slice(3));
+  applyStoredTheme();
+  syncInputsFromState();
+  render();
+})();
+</script>
+</body>
+</html>
